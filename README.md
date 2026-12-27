@@ -10,7 +10,6 @@
 |---|---|
 | **[Agent-Board](https://github.com/Stefan-Paun/agent-board)** · [▶ demo](https://stefanpaun.page/agent-board/?demo=1) | A pixel-art live view of your Claude Code agents. Every subagent walks into the room of the tool it is using. |
 | **[Stackworks](https://github.com/Stefan-Paun/stackworks)** · [▶ play](https://stefanpaun.page/stackworks/en/) | 35 assembly puzzles on a home-made 32-bit CPU, written in Rust and compiled to WebAssembly. The debugger can step backwards. |
-| **[Resonance](https://github.com/Stefan-Paun/resonance)** · [▶ look around](https://stefanpaun.page/resonance/) | Spotify listening habits as a 3D night sky, computed in the browser. |
 | **[Detention](https://github.com/Stefan-Paun/detention)** · [▶ demo](https://stefanpaun.page/detention/) | A werewolf game against AI characters who lie, deduce and remember. In German; the demo uses scripted characters. |
 
 ## Security for AI coding
